@@ -1,8 +1,8 @@
 # CoinTraVert
 
-**A desktop currency converter with live exchange rates, user accounts and conversion history.**
+**A desktop currency converter with the latest available exchange rates, user accounts and a personal conversion history.**
 
-CoinTraVert converts between world currencies using real-time rates from the ExchangeRate API. Each user has their own account, and every conversion is saved to a personal history so it can be reviewed later.
+CoinTraVert converts between world currencies using the latest available rates from the ExchangeRate API. Each user has their own account, and every conversion is saved to a personal history so it can be reviewed later.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![CustomTkinter](https://img.shields.io/badge/CustomTkinter-1F6FEB)
@@ -24,7 +24,7 @@ CoinTraVert converts between world currencies using real-time rates from the Exc
 ## Features
 
 - **User accounts:** sign up and log in, with duplicate-email and input validation
-- **Live currency conversion:** converts any supported currency pair using real-time rates
+- **Currency conversion:** converts between 160+ currencies using the latest available rates
 - **One-click swap:** switch the "from" and "to" currencies instantly
 - **Peso rate board:** shows what 1 Philippine peso is worth in other currencies
 - **Conversion history:** every conversion is saved per user with its date and time
@@ -41,8 +41,9 @@ CoinTraVert converts between world currencies using real-time rates from the Exc
 
 I worked on this team project as the **Desktop Application Developer** and led the team as **Project Manager**.
 
-- Integrated the ExchangeRate API to fetch real-time rates for currency conversions.
-- Designed a desktop interface in CustomTkinter, with conversion history and quick currency selection.
+- Integrated the **ExchangeRate API** to convert between 160+ currencies using the latest available rates.
+- Designed the **desktop interface** in CustomTkinter, with searchable currency selection and one-click swap.
+- Built a **per-user conversion history** in SQLite, showing currencies, amounts and timestamps.
 
 ## Tech Stack
 
@@ -74,7 +75,7 @@ CoinTraVert/
 ### Installation
 
 ```bash
-git clone https://github.com/kathdzamora/cointravert.git
+git clone https://github.com/kathrinazamora/cointravert.git
 cd cointravert
 pip install -r requirements.txt
 ```
@@ -102,4 +103,4 @@ CoinTraVert was built as a team project for a programming course (October – De
 ## Author
 
 **Kathrina Marhiel Zamora** · BS Information Technology, Pampanga State University
-GitHub: [@kathdzamora](https://github.com/kathdzamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathdzamora](https://www.linkedin.com/in/kathdzamora)
+GitHub: [@kathrinazamora](https://github.com/kathrinazamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathrinazamora](https://www.linkedin.com/in/kathrinazamora)
