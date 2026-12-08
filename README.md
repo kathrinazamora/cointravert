@@ -41,9 +41,9 @@ CoinTraVert converts between world currencies using the latest available rates f
 
 I worked on this team project as the **Desktop Application Developer** and led the team as **Project Manager**.
 
-- Integrated the **ExchangeRate API** to convert between 160+ currencies using the latest available rates.
-- Designed the **desktop interface** in CustomTkinter, with searchable currency selection and one-click swap.
-- Built a **per-user conversion history** in SQLite, showing currencies, amounts and timestamps.
+- Co-integrated the **ExchangeRate API** to convert between 160+ currencies using the latest available rates.
+- Co-designed the **desktop interface** in CustomTkinter, with searchable currency selection and one-click swap.
+- Co-built a **per-user conversion history** in SQLite, showing currencies, amounts and timestamps.
 
 ## Tech Stack
 
